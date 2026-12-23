@@ -76,3 +76,6 @@ Depending on the `<mode>` the `<output files>` and `<options>` have to be set ac
            
   - Optimized polynomial generation 
 
+
+## HO HO HO! MERRY CHRISTMASS!
+<!-- advisory-M3 -->
